@@ -1,37 +1,67 @@
-# Data Warehouse and Analytics Project
+# 📊 Data Warehouse and Analytics Project
 
-Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project highlights industry best practices in data engineering and analytics.
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+## 📖 Project Overview
+
+This project demonstrates an end-to-end data warehousing and analytics solution, covering everything from data ingestion and transformation to generating actionable business insights.
+
+Designed as a portfolio project, it incorporates industry best practices in **Data Engineering, Data Modelling, ETL, and Data Analytics**.
 
 ---
 
-### 🚀 Project Requirements
+## 🏗️ Data Architecture
 
-### Building the Data Warehouse (Data Engineering)
+The project follows the **Medallion Architecture**, consisting of three layers:
+
+| Layer | Description |
+|---|---|
+| 🥉 **Bronze** | Stores raw data imported from ERP and CRM source systems. |
+| 🥈 **Silver** | Cleanses, standardizes, and transforms raw data. |
+| 🥇 **Gold** | Provides business-ready data optimized for analytics and reporting. |
+
+---
+
+## 🚀 Project Requirements
+
+### 1. Data Warehouse — Data Engineering
 
 #### Objective
-Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
+
+Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed business decision-making.
 
 #### Specifications
-**Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
-**Data Quality**: Cleanse and resolve data quality issues prior to analysis.
-**Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
-**Scope**: Focus on the latest dataset only%3B historization of data is not required.
-**Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
----
+- **Data Sources:** Import data from ERP and CRM systems provided as CSV files.
+- **Data Quality:** Identify and resolve data quality issues before analysis.
+- **Data Integration:** Combine multiple source systems into a unified, user-friendly data model.
+- **Data Modelling:** Design a data model optimized for analytical queries.
+- **Scope:** Focus on the latest dataset; historical data tracking is not required.
+- **Documentation:** Provide clear documentation for business stakeholders and analytics teams.
 
-### BI: Analytics & Reporting (Data Analytics)
+### 2. Business Intelligence — Data Analytics
 
 #### Objective
-Develop SQL-based analytics to deliver detailed insights into:
-- **Customer Behavior**
-- **Product Performance**
-- **Sales Trends**
 
-These insights empower stakeholders with key business metrics, enabling strategic decision-making.
+Develop SQL-based analytics to generate meaningful insights into key business areas:
+
+- **Customer Behavior:** Understand customer purchasing patterns and preferences.
+- **Product Performance:** Evaluate product sales and performance.
+- **Sales Trends:** Identify revenue patterns and sales performance over time.
+
+These insights support data-driven decision-making and help stakeholders understand key business metrics.
 
 ---
 
-## 🛡️ License
-This project is licensed under the [MIT License] (LICENSE). You are free to use, modify, and share this project with proper attribution.
+## 🛠️ Technologies & Concepts
+
+| Technology / Concept | Purpose |
+|---|---|
+| Microsoft SQL Server | Database management |
+| T-SQL | Data transformation and analytics |
+| CSV | Source data |
+| ETL | Extract, Transform, Load |
+| Medallion Architecture | Layered data processing |
+| Data Modelling | Analytical data organization |
